@@ -121,3 +121,13 @@ nevera	https://images.unsplash.com/photo-1782215850348-fea7ea66ce6a	Rimac is end
 cnnev	https://images.unsplash.com/photo-1709964678041-a0fe6865c809	In Oct 2026 new-energy cars took a record 67.5% of China's car sales, says the CPCA.
 polestar2	https://images.unsplash.com/photo-1668283747664-16bcd40c7340	Polestar has ended Polestar 2 production in China after 6 years and about 200,000 cars.
 p917	https://images.unsplash.com/photo-1727941272352-e5ba1b5aebed	In June 1970 the Porsche 917 gave Porsche its first overall Le Mans win, covering 4,607 km.
+bydwhale	https://images.unsplash.com/photo-1728469876764-d21cc7153e65	In Nov 2026 BYD revealed the Whale MPV; BYD says it does 900 km and charges in 9 minutes.
+gti1976	https://images.unsplash.com/photo-1630019499081-50ed7838a1cd	In Nov 2026 VW revealed the Golf GTI 1976: manual only, 321 hp and just 1,976 cars.
+296cs	https://images.unsplash.com/photo-1721139430306-a13f8a6a6d5a	In Nov 2026 Ferrari revealed the 296 Challenge Stradale: no hybrid, 670 cv and 0-100 in 2.8 s.
+genesishev	https://images.unsplash.com/photo-1714438055175-4956358fe0f6	In Nov 2026 Genesis revealed G80 and GV80 hybrids with 347 hp; Genesis says over 500 miles per tank.
+gt40	https://images.unsplash.com/photo-1786909966312-5f7385c912ec	In June 1966 Ford GT40s finished 1-2-3 at Le Mans, ending Ferrari's run of six straight wins.
+kiaev120k	https://images.unsplash.com/photo-1733292643804-f14ab31d88fb	By mid-Nov 2026 Kia had sold 120,360 EVs in Korea, reportedly the first brand past 100,000 in a year.
+cobra27	https://images.unsplash.com/photo-1754973277231-226bfa00a8d1	In Nov 2026 Ford confirmed the Mustang Cobra returns in late 2027, teased with an all-motor heart.
+a8end	https://images.unsplash.com/photo-1657779912012-a5e59905ffdc	In Nov 2026 reports confirmed Audi A8 production at Neckarsulm has ended after 32 years.
+eqs539	https://images.unsplash.com/photo-1672644087841-7c28b3e501ee	In Nov 2026 a Mercedes EQS 450+ drove 539 miles on one charge in Edmunds' range test.
+delta6	https://images.unsplash.com/photo-1672737920574-76d70271394f	Lancia's Delta won six straight World Rally manufacturers' titles, from 1987 to 1992.
