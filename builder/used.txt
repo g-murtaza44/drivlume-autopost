@@ -131,3 +131,12 @@ cobra27	https://images.unsplash.com/photo-1754973277231-226bfa00a8d1	In Nov 2026
 a8end	https://images.unsplash.com/photo-1657779912012-a5e59905ffdc	In Nov 2026 reports confirmed Audi A8 production at Neckarsulm has ended after 32 years.
 eqs539	https://images.unsplash.com/photo-1672644087841-7c28b3e501ee	In Nov 2026 a Mercedes EQS 450+ drove 539 miles on one charge in Edmunds' range test.
 delta6	https://images.unsplash.com/photo-1672737920574-76d70271394f	Lancia's Delta won six straight World Rally manufacturers' titles, from 1987 to 1992.
+nysubs	https://images.unsplash.com/photo-1627018549036-9e88bf289218	On 23 Nov 2026 New York banned subscription fees for built-in car features like heated seats.
+forester26	https://images.unsplash.com/photo-1659664293712-6c90e0b078f8	By November 2026 Subaru sold 189,010 Foresters in the US, a new annual record with a month left.
+bydhan3	https://images.unsplash.com/photo-1728469876484-5d2be7505849	BYD says its new Han, shown at Guangzhou in Nov 2026, charges 10-97% in 9 minutes with up to 697 hp.
+p959dakar	https://images.unsplash.com/photo-1689589079779-d442bba9ef97	In January 1986 the Porsche 959 finished first and second at the Paris-Dakar Rally.
+f355clarkson	https://images.unsplash.com/photo-1597687210367-a4915552d886	On 14 Nov 2026 Jeremy Clarkson's old Ferrari F355 GTS sold for £405,000, a live-auction record.
+crv400k	https://images.unsplash.com/photo-1707070182914-fb69f596c98e	Before December 2026 even started, Honda had sold over 400,000 CR-Vs in the US this year.
+usev10	https://images.unsplash.com/photo-1615829386703-e2bb66a7cb7d	In Oct 2026 US new EV sales rose 3% year on year to about 83,262, their first gain of 2026.
+delorean	https://images.unsplash.com/photo-1762243200028-815306a2e97a	The DeLorean DMC-12 was built for only about two years, yet Back to the Future made it immortal.
+f50record	https://images.unsplash.com/photo-1654442593640-68f1db5a667d	On 31 Oct 2026 a 106-mile Ferrari F50 sold for $18.7 million, the most ever paid for an F50.
