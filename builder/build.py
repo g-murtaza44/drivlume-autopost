@@ -13,6 +13,7 @@ batch.json = list of items:
 import json,os,sys,re,shutil,subprocess
 from concurrent.futures import ProcessPoolExecutor
 B=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(B);sys.path.insert(0,B)
+from tags import make_tags
 OUT=os.path.join(B,'out')
 T={'sup':'#jdm #toyota #supra #2jz #carsofinstagram #carfacts #cartok #automotive #drivlume',
 'jdm':'#jdm #jdmlegends #japanesecars #carsofinstagram #carfacts #classiccars #cartok #automotive #drivlume',
@@ -71,7 +72,7 @@ def main():
     for it in items:
         n+=1;o=os.path.join(P,f"{n:03d}_{it['key']}");os.makedirs(o,exist_ok=True)
         pr=' (plate replaced)' if it.get('plates') else ''
-        cap=f"{it['body']}\n\nPictured: {it['pictured']}.\nSource: {it['source']}.\nPhoto: {it['author']} / Unsplash{pr}\n\n{T.get(it['tags'],it['tags'])}"
+        cap=f"{it['body']}\n\nPictured: {it['pictured']}.\nSource: {it['source']}.\nPhoto: {it['author']} / Unsplash{pr}\n\n{make_tags(it['text']+' '+it['body']+' '+it['pictured'])}"
         open(o+'/caption.txt','w').write(cap);open(o+'/mood.txt','w').write(it.get('mood','phonk'))
         shutil.copy(os.path.join(OUT,it['key'],'reel.mp4'),o+'/reel.mp4');print('queued',o)
     with open(os.path.join(B,'used.txt'),'a') as u:

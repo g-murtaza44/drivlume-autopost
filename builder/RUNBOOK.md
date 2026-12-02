@@ -26,3 +26,8 @@ Count unposted folders = folders in posts/ not listed in posted.log. 5 are used 
 4. `python3 builder/build.py batch.json` -> creates posts/NNN_key and appends used.txt.
 5. `git pull --rebase`, commit (posts + builder/used.txt), push to main.
 6. Report to GM in Roman Urdu, short: how many added, queue lasts until which date (PKT), and send grid.jpg.
+
+## Hashtags (GM rule, 3 Dec 2026)
+- build.py makes tags automatically with builder/tags.py: brand + model (what owners and dreamers search), 1-2 rival brands, year tags for years in the story (#2027 #cars2027), topic tags, broad reach tags, #drivlume. Max 15.
+- scripts/post.py adds #newyear #happynewyear #newyearYYYY #YYYY between 24 Dec and 7 Jan automatically.
+- Every Monday a GitHub job writes builder/stats.csv and builder/tag_rank.csv (tags ranked by views/engagement vs page average). On each run, read tag_rank.csv: drop tags with vs_page_avg < 0.7 from BROAD/TOPIC in tags.py, and give tags > 1.3 priority. Also search for currently trending car hashtags (Instagram creators / Meta for Creators posts) and add up to 2 relevant ones. Commit tags.py changes.

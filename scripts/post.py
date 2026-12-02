@@ -1,4 +1,5 @@
 import json, os, sys, time, urllib.parse, urllib.request
+from datetime import datetime, timedelta, timezone
 
 G = "https://graph.facebook.com/v27.0"
 TOKEN = os.environ["IG_TOKEN"]
@@ -31,9 +32,18 @@ def pick_audio(mood):
     print("Audio:", a.get("title"), "-", a.get("display_artist") or a.get("artist"))
     return a.get("audio_id") or a.get("id")
 
+def seasonal(caption):
+    # New-year tags around the year change (PKT)
+    now = datetime.now(timezone(timedelta(hours=5)))
+    y = now.year + 1 if now.month == 12 else now.year
+    if (now.month == 12 and now.day >= 24) or (now.month == 1 and now.day <= 7):
+        extra = f" #newyear #happynewyear #newyear{y} #{y}"
+        caption = caption.replace(" #drivlume", extra + " #drivlume", 1) if " #drivlume" in caption else caption + extra
+    return caption
+
 def post(folder):
     video = REPO_RAW + f"{folder}/reel.mp4"
-    caption = open(f"{folder}/caption.txt", encoding="utf-8").read().strip()
+    caption = seasonal(open(f"{folder}/caption.txt", encoding="utf-8").read().strip())
     mood = open(f"{folder}/mood.txt").read().strip() if os.path.exists(f"{folder}/mood.txt") else ""
     aid = pick_audio(mood)
     c = call("POST", f"{IGID}/media", {"media_type": "REELS", "video_url": video, "caption": caption,
