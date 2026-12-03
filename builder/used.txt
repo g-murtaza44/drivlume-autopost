@@ -140,3 +140,13 @@ crv400k	https://images.unsplash.com/photo-1707070182914-fb69f596c98e	Before Dece
 usev10	https://images.unsplash.com/photo-1615829386703-e2bb66a7cb7d	In Oct 2026 US new EV sales rose 3% year on year to about 83,262, their first gain of 2026.
 delorean	https://images.unsplash.com/photo-1762243200028-815306a2e97a	The DeLorean DMC-12 was built for only about two years, yet Back to the Future made it immortal.
 f50record	https://images.unsplash.com/photo-1654442593640-68f1db5a667d	On 31 Oct 2026 a 106-mile Ferrari F50 sold for $18.7 million, the most ever paid for an F50.
+elgrandcoty	https://images.unsplash.com/photo-1712152775803-35a8f6937663	On 3 Dec 2026 the all-new Nissan Elgrand won Japan Car of the Year, Nissan's first win since 2022.
+vfactsmy	https://images.unsplash.com/photo-1632584028306-adc0a9d5a9b4	In Nov 2026 the Tesla Model Y was Australia's best-selling car, with 5,202 sold.
+kianov26	https://images.unsplash.com/photo-1741765641428-4541a85be8ff	In Nov 2026 Kia America sold 72,727 cars, its best November ever, while Hyundai fell 11%.
+landrover48	https://images.unsplash.com/photo-1614104422336-f08439a8262c	The first Land Rover was unveiled at the Amsterdam Motor Show on 30 April 1948.
+alpinab7	https://images.unsplash.com/photo-1731988666860-b4b5e312ed82	BMW confirmed the ALPINA B7 sedan and ALPINA XB7 SUV, both due in 2027.
+lambogt	https://images.unsplash.com/photo-1761342670023-4b9a500698a2	Lamborghini's CEO confirmed its fourth model will be a raised 2+2 GT with plug-in hybrid power.
+teslafr26	https://images.unsplash.com/photo-1771289083523-35928b27b03e	In Nov 2026 Tesla registered 9,211 cars in France, up 479% on November 2025.
+p911in1963	https://images.unsplash.com/photo-1595785371554-eb445d0df6a9	The Porsche 911 debuted at Frankfurt in September 1963 as the 901, renamed after Peugeot objected.
+sennansx	https://images.unsplash.com/photo-1624343844184-d900689f8f91	Ayrton Senna's 1991 Honda NSX sold for £871,250 in London, reportedly an NSX auction record.
+valkyrierec	https://images.unsplash.com/photo-1709115667750-477f8c010420	A 2023 Aston Martin Valkyrie sold for £2,761,250 in London, a world auction record for the model.

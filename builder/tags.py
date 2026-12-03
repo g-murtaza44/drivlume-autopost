@@ -50,7 +50,7 @@ BRANDS = {  # keyword: (brand tags, rival tags)
  'volvo':(['#volvo'],['#bmw','#audi']),
 }
 TOPIC = [  # (regex on text, tags)
- (r'\b(ev|electric|battery|charging|kwh|range)\b',['#electriccar','#ev','#evnews']),
+ (r'\b(ev|electric|battery|charging|kwh|range)\b',['#electriccar','#ev']),
  (r'record|fastest|nurburgring|nürburgring|top speed|km/h|mph',['#worldrecord','#topspeed']),
  (r'le mans|rally|wrc|f1\b|race|racing|dakar',['#motorsport','#racing']),
  (r'auction|sold for',['#carauction','#classiccars']),
