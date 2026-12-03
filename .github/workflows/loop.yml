@@ -35,8 +35,6 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
           THREADS_KEY: ${{ secrets.THREADS_KEY }}
-          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
-          THREADS_KEY: ${{ secrets.THREADS_KEY }}
       - name: Save log
         if: steps.guard.outputs.others == '0'
         run: |
