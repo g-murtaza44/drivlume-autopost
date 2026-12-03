@@ -58,6 +58,9 @@ def post(folder):
     p = call("POST", f"{IGID}/media_publish", {"creation_id": cid})
     print("PUBLISHED", p)
     story(video)
+    try:
+        import threads; threads.post(video, caption)
+    except Exception as e: print('Threads skipped:', e)
 
 def story(video):
     # Also share the reel video as a Story. Never fails the run.
