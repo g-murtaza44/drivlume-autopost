@@ -1,6 +1,6 @@
 """Weekly: pull per-post stats and rank hashtags -> builder/stats.csv, builder/tag_rank.csv"""
 import json,os,re,urllib.parse,urllib.request,csv,collections
-G="https://graph.facebook.com/v27.0";T=os.environ["IG_TOKEN"];IG=os.environ.get("IG_ID","17841472809833189")
+G="https://graph.facebook.com/v27.0";T=__import__("igtok").get();IG=os.environ.get("IG_ID","17841472809833189")
 def get(path,**p):
     p["access_token"]=T;return json.load(urllib.request.urlopen(f"{G}/{path}?{urllib.parse.urlencode(p)}",timeout=60))
 rows=[];url=None;res=get(f"{IG}/media",fields="id,caption,like_count,comments_count,timestamp",limit=50)

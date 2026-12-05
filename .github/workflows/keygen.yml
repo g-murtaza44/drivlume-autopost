@@ -1,0 +1,16 @@
+name: IG key setup (run once)
+on: workflow_dispatch
+permissions: {contents: write}
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: {THREADS_KEY: "${{ secrets.THREADS_KEY }}"}
+        run: |
+          [ -f ig_pub.pem ] && exit 0
+          openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:4096 -out /tmp/p.pem
+          openssl pkey -in /tmp/p.pem -pubout -out ig_pub.pem
+          openssl enc -aes-256-cbc -pbkdf2 -a -A -pass env:THREADS_KEY -in /tmp/p.pem -out ig_priv.enc
+          git config user.name drivlume-bot; git config user.email bot@users.noreply.github.com
+          git add ig_pub.pem ig_priv.enc; git commit -m "IG key"; git push

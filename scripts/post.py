@@ -2,7 +2,7 @@ import json, os, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
 G = "https://graph.facebook.com/v27.0"
-TOKEN = os.environ["IG_TOKEN"]
+import igtok; TOKEN = igtok.get()
 IGID = os.environ.get("IG_ID", "17841472809833189")
 REPO_RAW = "https://raw.githubusercontent.com/g-murtaza44/drivlume-autopost/main/"
 
