@@ -31,3 +31,12 @@ Count unposted folders = folders in posts/ not listed in posted.log. 5 are used 
 - build.py makes tags automatically with builder/tags.py: brand + model (what owners and dreamers search), 1-2 rival brands, year tags for years in the story (#2027 #cars2027), topic tags, broad reach tags, #drivlume. Max 15.
 - scripts/post.py adds #newyear #happynewyear #newyearYYYY #YYYY between 24 Dec and 7 Jan automatically.
 - Every Monday a GitHub job writes builder/stats.csv and builder/tag_rank.csv (tags ranked by views/engagement vs page average). On each run, read tag_rank.csv: drop tags with vs_page_avg < 0.7 from BROAD/TOPIC in tags.py, and give tags > 1.3 priority. Also search for currently trending car hashtags (Instagram creators / Meta for Creators posts) and add up to 2 relevant ones. Commit tags.py changes.
+
+## PHOTO QUALITY GATE (GM, 5 Dec 2026, after two bad reels: Polestar 2 and 917 had a big foreground pillar, 917 story showed a 963)
+Before building, open EVERY candidate photo (Read the image) and reject it if ANY is true:
+- Something blocks the view: pillar, wall, door frame, people, fence, foreground object, heavy shadow band, split/double-exposure look.
+- The car is not fully visible (cut by the frame), or it is a close-up of a badge, grille, light or wheel.
+- The photo is dark, blurry, low-contrast, or the car is small in the frame.
+- It is the wrong car for the story. For history/classic stories (e.g. "Porsche 917 won Le Mans") the EXACT model is required; if no good photo exists, pick another story. For news, a close relative is allowed only if "Pictured:" says so clearly.
+Prefer: whole car, 3/4 front angle, clean background, good light, car filling 50-80% of the width.
+After preview, look at builder/out/grid.jpg and rebuild anything that fails the same checks. Never ship a reel you would not show GM.
