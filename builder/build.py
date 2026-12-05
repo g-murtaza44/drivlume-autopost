@@ -74,6 +74,8 @@ def main():
         pr=' (plate replaced)' if it.get('plates') else ''
         cap=f"{it['body']}\n\nPictured: {it['pictured']}.\nSource: {it['source']}.\nPhoto: {it['author']} / Unsplash{pr}\n\n{make_tags(it['text']+' '+it['body']+' '+it['pictured'])}"
         open(o+'/caption.txt','w').write(cap);open(o+'/mood.txt','w').write(it.get('mood','phonk'))
+        for f in ('threads','threads_reply'):
+            if it.get(f): open(o+f'/{f}.txt','w').write(it[f][:500])
         shutil.copy(os.path.join(OUT,it['key'],'reel.mp4'),o+'/reel.mp4');print('queued',o)
     with open(os.path.join(B,'used.txt'),'a') as u:
         for it in items: u.write(f"{it['key']}\t{it['photo'].split('?')[0]}\t{re.sub(r'[*]','',it['text'])}\n")

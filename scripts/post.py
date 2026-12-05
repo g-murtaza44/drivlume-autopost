@@ -67,7 +67,7 @@ def post(folder):
     print("PUBLISHED", p)
     story(video)
     try:
-        import threads; threads.post(video, caption)
+        import threads; threads.post(video, caption, folder)
     except Exception as e: print('Threads skipped:', e)
 
 def story(video):

@@ -42,3 +42,9 @@ Before building, open EVERY candidate photo (Read the image) and reject it if AN
 - It is the wrong car for the story. For history/classic stories (e.g. "Porsche 917 won Le Mans") the EXACT model is required; if no good photo exists, pick another story. For news, a close relative is allowed only if "Pictured:" says so clearly.
 Prefer: whole car, 3/4 front angle, clean background, good light, car filling 50-80% of the width.
 After preview, look at builder/out/grid.jpg and rebuild anything that fails the same checks. Never ship a reel you would not show GM.
+
+## THREADS TEXT (required for every post)
+Threads is text-first, so every batch item MUST have two extra fields (build.py writes threads.txt and threads_reply.txt):
+- "threads": max 480 chars. Talk like a car-buddy, not a news anchor. Line 1 = punchy hook or hot take (no "Pictured/Source/Photo"). Then the key fact with the big number, one short opinion line, and end with a direct question people want to argue about. Exactly ONE hashtag at the very end (brand or niche, never #drivlume/#carsofinstagram).
+- "threads_reply": max 300 chars. Posted as a reply under the main thread: one extra fact not in the main post + the source + a second, different question.
+Facts must match the caption exactly. No em dashes.

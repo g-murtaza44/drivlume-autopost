@@ -45,12 +45,17 @@ def text_from(caption):
     txt = (txt[:440].rsplit(" ", 1)[0] + "…") if len(txt) > 450 else txt
     return txt + f"\n\n#{topic}"
 
-def post(video_url, caption):
+def _read(folder, name):
+    f = f"{folder}/{name}" if folder else ""
+    return open(f, encoding="utf-8").read().strip()[:500] if f and os.path.exists(f) else ""
+
+def post(video_url, caption, folder=None):
+    """Main post = threads.txt (casual, text-first) or caption fallback. Then a reply from threads_reply.txt."""
     try:
         d = load()
         if not d: print("Threads: no token set, skipped"); return
         d = refresh(d); tok = d["token"]
-        c = req("POST", "me/threads", media_type="VIDEO", video_url=video_url, text=text_from(caption), access_token=tok)
+        c = req("POST", "me/threads", media_type="VIDEO", video_url=video_url, text=_read(folder, "threads.txt") or text_from(caption), access_token=tok)
         cid = c["id"]
         for _ in range(30):
             time.sleep(10)
@@ -59,6 +64,12 @@ def post(video_url, caption):
             if st.get("status") == "ERROR": print("Threads container error:", st); return
         r = req("POST", "me/threads_publish", creation_id=cid, access_token=tok)
         print("THREADS PUBLISHED", r)
+        rep = _read(folder, "threads_reply.txt")
+        if rep:
+            time.sleep(20)
+            c2 = req("POST", "me/threads", media_type="TEXT", text=rep, reply_to_id=r["id"], access_token=tok)
+            time.sleep(5)
+            print("THREADS REPLY", req("POST", "me/threads_publish", creation_id=c2["id"], access_token=tok))
     except urllib.error.HTTPError as e:
         print("Threads failed (reel is fine):", e.read().decode()[:300])
     except Exception as e:
