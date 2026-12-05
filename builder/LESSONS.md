@@ -14,3 +14,8 @@
 - Instagram library music trending audio helps; mood words: phonk, synthwave, epic, cinematic, chill.
 
 ## Experiments log (one line each: date, change, result after 7 days)
+
+## 5 Dec 2026: views data now available
+- IG token now has instagram_manage_insights, stored encrypted in ig_token.enc (never expires). builder/stats.csv now has views, reach, shares, saves.
+- From now on rank topics and tags by VIEWS (not likes). Check stats.csv before each build: build more of what got the most views, less of what got the least.
+- First read (5 Dec): views per reel are low (7 to 47) with the old long hashtag lists. Track whether 5-tag captions and Threads buddy text lift this.
