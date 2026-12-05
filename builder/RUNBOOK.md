@@ -1,5 +1,7 @@
 # Drivlume content runbook (for scheduled Claude sessions)
 
+FIRST read builder/LESSONS.md. After your run, add any new mistake or insight to it (one line, dated).
+
 Owner: GM. Instagram @drivlume, cars only. Engine posts 5 reels/day from `posts/` (09:17, 12:17, 15:17, 18:17, 21:17 PKT) via `.github/workflows/loop.yml`. posted.log lists what is already posted.
 
 ## When to build
@@ -28,8 +30,8 @@ Count unposted folders = folders in posts/ not listed in posted.log. 5 are used 
 6. Report to GM in Roman Urdu, short: how many added, queue lasts until which date (PKT), and send grid.jpg.
 
 ## Hashtags (GM rule, 3 Dec 2026)
-- build.py makes tags automatically with builder/tags.py: brand + model (what owners and dreamers search), 1-2 rival brands, year tags for years in the story (#2027 #cars2027), topic tags, broad reach tags, #drivlume. Max 15.
-- scripts/post.py adds #newyear #happynewyear #newyearYYYY #YYYY between 24 Dec and 7 Jan automatically.
+- Instagram allows only 5 hashtags per post (since Dec 2025). build.py makes 5 with tags.py: brand, model (or rival), niche, #carsofinstagram, #drivlume. Put the brand, model and key fact as plain words in the caption first line too (Instagram search reads captions).
+- scripts/post.py swaps #carsofinstagram for #newyearYYYY between 24 Dec and 7 Jan, and cuts any caption to 5 hashtags.
 - Every Monday a GitHub job writes builder/stats.csv and builder/tag_rank.csv (tags ranked by views/engagement vs page average). On each run, read tag_rank.csv: drop tags with vs_page_avg < 0.7 from BROAD/TOPIC in tags.py, and give tags > 1.3 priority. Also search for currently trending car hashtags (Instagram creators / Meta for Creators posts) and add up to 2 relevant ones. Commit tags.py changes.
 
 ## PHOTO QUALITY GATE (GM, 5 Dec 2026, after two bad reels: Polestar 2 and 917 had a big foreground pillar, 917 story showed a 963)

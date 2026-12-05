@@ -37,13 +37,21 @@ def seasonal(caption):
     now = datetime.now(timezone(timedelta(hours=5)))
     y = now.year + 1 if now.month == 12 else now.year
     if (now.month == 12 and now.day >= 24) or (now.month == 1 and now.day <= 7):
-        extra = f" #newyear #happynewyear #newyear{y} #{y}"
-        caption = caption.replace(" #drivlume", extra + " #drivlume", 1) if " #drivlume" in caption else caption + extra
+        caption = caption.replace("#carsofinstagram", f"#newyear{y}", 1)
     return caption
+
+def cap5(caption):
+    # Instagram allows max 5 hashtags per post (Dec 2025). Keep the first 5.
+    import re
+    seen=[]
+    def keep(m):
+        seen.append(m.group(0)); return m.group(0) if len(seen)<=5 else ""
+    out=re.sub(r"#\w+",keep,caption)
+    return re.sub(r"[ ]{2,}"," ",out).rstrip()
 
 def post(folder):
     video = REPO_RAW + f"{folder}/reel.mp4"
-    caption = seasonal(open(f"{folder}/caption.txt", encoding="utf-8").read().strip())
+    caption = cap5(seasonal(open(f"{folder}/caption.txt", encoding="utf-8").read().strip()))
     mood = open(f"{folder}/mood.txt").read().strip() if os.path.exists(f"{folder}/mood.txt") else ""
     aid = pick_audio(mood)
     c = call("POST", f"{IGID}/media", {"media_type": "REELS", "video_url": video, "caption": caption,

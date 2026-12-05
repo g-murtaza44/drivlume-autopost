@@ -1,0 +1,16 @@
+# Drivlume lessons (read FIRST on every run, add to it when you learn something)
+
+## Mistakes never to repeat
+- 2026-12-04: Polestar 2 and Porsche 917 reels used photos with a big foreground pillar (looked like a split image) and the 917 story showed a Porsche 963. GM was furious. Rule: follow the PHOTO QUALITY GATE in RUNBOOK.md; history stories need the exact model.
+- 2026-12-05 audit held 5 weak reels: car cut off (Mustang), only a tail light (BYD Han), too dark (959), only a logo (Elgrand), only a grille (Alpina). Never use close-ups or dark photos.
+- 2026-12-05: captions had 9-15 hashtags, but Instagram caps posts at 5 hashtags since Dec 2025. Now max 5 (tags.py + cap5 in post.py).
+- Nov 2026: week-1 reels used low-res, blurred fills. Never blur; full-res portrait only.
+- 21-23 Nov 2026: queue ran empty for 2 days. Keep at least 25 unposted reels.
+
+## What we know about reach (update weekly from builder/tag_rank.csv and stats.csv)
+- Reach per reel is ~100-200 views (Dec 2026). Goal: break 1,000.
+- Instagram ranks Reels mostly on watch time, replays, shares, saves and comments; hashtags help only a little. So: the hook (number + first line) must stop the scroll, the caption must end with a question people want to answer, and topics should be ones people share (records, prices, rivalries, "end of an era", Pakistan-relevant cars).
+- Keywords in the caption's first line matter for Instagram search (brand + model + what happened).
+- Instagram library music trending audio helps; mood words: phonk, synthwave, epic, cinematic, chill.
+
+## Experiments log (one line each: date, change, result after 7 days)
