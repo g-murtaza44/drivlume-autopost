@@ -21,3 +21,8 @@
 - IG token now has instagram_manage_insights, stored encrypted in ig_token.enc (never expires). builder/stats.csv now has views, reach, shares, saves.
 - From now on rank topics and tags by VIEWS (not likes). Check stats.csv before each build: build more of what got the most views, less of what got the least.
 - First read (5 Dec): views per reel are low (7 to 47) with the old long hashtag lists. Track whether 5-tag captions and Threads buddy text lift this.
+
+## 7 Dec 2026: POLITICS MISTAKE (GM furious)
+- Reel 134_nysubs talked about New York Governor Hochul and a state law. It went to IG, Story and Threads. GM had said never politics/governors/states.
+- 140_usev10 also mentioned the federal tax credit; removed before posting.
+- Fix: NO POLITICS rule in RUNBOOK, scripts/safe.py blocks political words at posting time, audit task rejects any political reel. Before picking a news story ask: is this about cars, or about a government? If government, skip.

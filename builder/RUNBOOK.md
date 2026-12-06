@@ -1,6 +1,6 @@
 # Drivlume content runbook (for scheduled Claude sessions)
 
-FIRST read builder/LESSONS.md. After your run, add any new mistake or insight to it (one line, dated).
+FIRST read builder/LESSONS.md and obey the NO POLITICS rule below. After your run, add any new mistake or insight to it (one line, dated).
 
 Owner: GM. Instagram @drivlume, cars only. Engine posts 5 reels/day from `posts/` (09:17, 12:17, 15:17, 18:17, 21:17 PKT) via `.github/workflows/loop.yml`. posted.log lists what is already posted.
 
@@ -48,3 +48,7 @@ Threads is text-first, so every batch item MUST have two extra fields (build.py 
 - "threads": max 480 chars. Talk like a car-buddy, not a news anchor. Line 1 = punchy hook or hot take (no "Pictured/Source/Photo"). Then the key fact with the big number, one short opinion line, and end with a direct question people want to argue about. Exactly ONE hashtag at the very end (brand or niche, never #drivlume/#carsofinstagram).
 - "threads_reply": max 300 chars. Posted as a reply under the main thread: one extra fact not in the main post + the source + a second, different question.
 Facts must match the caption exactly. No em dashes.
+
+## NO POLITICS (GM's hard rule, zero exceptions)
+Never write about governors, states, governments, ministers, presidents, politicians, laws, bans, taxes, tax credits, tariffs, subsidies, elections, regulators, sanctions, wars or any country's politics, not even as background or a "fine print" line. Not in the caption, image text, threads.txt or threads_reply.txt. If a car story needs any of that to make sense, skip the story. Sales numbers, records, launches, auctions, races and history only.
+scripts/safe.py hard-blocks these words at posting time (the reel is skipped), so a political reel is a wasted slot: check before building.

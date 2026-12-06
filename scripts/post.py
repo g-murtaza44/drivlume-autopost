@@ -52,6 +52,11 @@ def cap5(caption):
 def post(folder):
     video = REPO_RAW + f"{folder}/reel.mp4"
     caption = cap5(seasonal(open(f"{folder}/caption.txt", encoding="utf-8").read().strip()))
+    import safe, glob
+    txts = [open(f, encoding="utf-8").read() for f in glob.glob(f"{folder}/*.txt")]
+    bad = safe.check(*txts)
+    if bad:
+        raise SystemExit(f"BLOCKED (politics words {bad}): {folder}")
     mood = open(f"{folder}/mood.txt").read().strip() if os.path.exists(f"{folder}/mood.txt") else ""
     aid = pick_audio(mood)
     c = call("POST", f"{IGID}/media", {"media_type": "REELS", "video_url": video, "caption": caption,
@@ -120,7 +125,11 @@ def next_folder():
     if not os.path.isdir("posts"): return None
     for f in sorted(os.listdir("posts")):
         path = f"posts/{f}"
-        if path not in done and os.path.exists(f"{path}/reel.mp4"): return path
+        if path not in done and os.path.exists(f"{path}/reel.mp4"):
+            import safe, glob
+            bad = safe.check(*[open(x, encoding="utf-8").read() for x in glob.glob(f"{path}/*.txt")])
+            if bad: print("SKIPPED politics", path, bad); continue
+            return path
     return None
 
 if __name__ == "__main__":
