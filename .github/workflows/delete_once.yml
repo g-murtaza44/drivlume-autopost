@@ -1,9 +1,0 @@
-name: Delete once
-on: workflow_dispatch
-jobs:
-  d:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - run: python scripts/delete_once.py
-        env: {IG_TOKEN: "${{ secrets.IG_TOKEN }}", THREADS_TOKEN: "${{ secrets.THREADS_TOKEN }}", THREADS_KEY: "${{ secrets.THREADS_KEY }}"}
