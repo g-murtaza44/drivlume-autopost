@@ -150,3 +150,19 @@ teslafr26	https://images.unsplash.com/photo-1771289083523-35928b27b03e	In Nov 20
 p911in1963	https://images.unsplash.com/photo-1595785371554-eb445d0df6a9	The Porsche 911 debuted at Frankfurt in September 1963 as the 901, renamed after Peugeot objected.
 sennansx	https://images.unsplash.com/photo-1624343844184-d900689f8f91	Ayrton Senna's 1991 Honda NSX sold for £871,250 in London, reportedly an NSX auction record.
 valkyrierec	https://images.unsplash.com/photo-1709115667750-477f8c010420	A 2023 Aston Martin Valkyrie sold for £2,761,250 in London, a world auction record for the model.
+skyline38	https://images.unsplash.com/photo-1672717898602-18925e5711eb	On 6 Dec 2026 Nissan's CEO drove the new Skyline at Fuji; Nissan says it took 26 months to develop.
+ukmodel3	https://images.unsplash.com/photo-1585011664466-b7bbe92f34ef	In Nov 2026 the Tesla Model 3 was the UK's best-selling car, just 9 cars ahead of the Jaecoo 7.
+carreragt	https://images.unsplash.com/photo-1746088551588-5ccb62d67c6f	Porsche's Carrera GT used a V10 born for Le Mans, and only 1,270 were ever built.
+fseries	https://images.unsplash.com/photo-1707915443981-6718d1117d25	In Nov 2026 Ford's F-Series sales rose 10.6% even as Ford's total US sales fell 8.9%.
+norwaymy	https://images.unsplash.com/photo-1600661288038-cb63953bfc9f	In Nov 2026 97.7% of Norway's new cars were electric, and the Tesla Model Y led them all.
+bmw3recall	https://images.unsplash.com/photo-1728060838425-9da1e16ab12b	In Dec 2026 BMW recalled just 3 cars: two M3 Competitions and one M4, each getting a new turbo.
+slr2157	https://images.unsplash.com/photo-1711244961938-be1451188ae7	Built by hand in England, the Mercedes SLR McLaren ended at just 2,157 cars.
+broncosport	https://images.unsplash.com/photo-1695160075167-11d2d93019b2	On 2 Dec 2026 Ford recalled 704,152 Escapes and Bronco Sports over a carbon monoxide risk.
+miata27	https://images.unsplash.com/photo-1643928342164-2f89c3701f03	On 2 Dec 2026 Edmunds named the Mazda MX-5 Miata its best performance car for 2027.
+evo2	https://images.unsplash.com/photo-1711244961860-0e35122f3603	In March 1990 Mercedes showed the 190 E Evolution II, a racing special built just 502 times.
+p911recall	https://images.unsplash.com/photo-1614605637622-84a362f981f1	On 1 Dec 2026 Porsche recalled 14,345 Panameras and 911s over airbags that may fire on their own.
+germanyev	https://images.unsplash.com/photo-1655286375235-425e4014db67	In Nov 2026 EVs took 38% of German sales, beating every other drive type for the first time in 2026.
+hondatakata	https://images.unsplash.com/photo-1669622387977-7577dbb1791b	In Nov 2026 Honda and Acura recalled 810,592 cars, including 2012-13 Civics, over Takata airbags.
+murcielago	https://images.unsplash.com/photo-1648516083827-bf486d43ffef	From 2001 to 2010 Lamborghini built 4,099 Murciélagos, the last one an orange SV in May 2010.
+koenigval	https://images.unsplash.com/photo-1632993950427-44e4c8f90023	In Nov 2026 a new investment valued Koenigsegg at about €1.3 billion, Bloomberg reports.
+rivianr2	https://images.unsplash.com/photo-1667137092088-4215666af77d	In Nov 2026 MotorTrend named the Rivian R2 its 2027 SUV of the Year, picked from 32 contenders.

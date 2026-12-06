@@ -7,6 +7,8 @@
 - Nov 2026: week-1 reels used low-res, blurred fills. Never blur; full-res portrait only.
 - 21-23 Nov 2026: queue ran empty for 2 days. Keep at least 25 unposted reels.
 
+- 2026-12-07: Unsplash has few/no real photos of Chinese EVs (BYD, Leapmotor, XPeng, Geely, Haval, NIO Firefly), new concepts or Gordon Murray cars. Pick news stories about widely photographed models first, then research; check candidate photos on a contact sheet before writing text. tags.py auto-picks wrong model tags (e.g. 'evo' -> #lancerevolution, Rivian -> #tesla): review every caption's hashtag line after building.
+
 ## What we know about reach (update weekly from builder/tag_rank.csv and stats.csv)
 - Reach per reel is ~100-200 views (Dec 2026). Goal: break 1,000.
 - Instagram ranks Reels mostly on watch time, replays, shares, saves and comments; hashtags help only a little. So: the hook (number + first line) must stop the scroll, the caption must end with a question people want to answer, and topics should be ones people share (records, prices, rivalries, "end of an era", Pakistan-relevant cars).

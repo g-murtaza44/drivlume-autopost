@@ -51,7 +51,7 @@ BRANDS = {  # keyword: (brand tags, rival tags)
 }
 TOPIC = [  # (regex on text, tags)
  (r'\b(ev|electric|battery|charging|kwh|range)\b',['#electriccar','#ev']),
- (r'record|fastest|nurburgring|nürburgring|top speed|km/h|mph',['#worldrecord','#topspeed']),
+ (r'record|fastest|nurburgring|nürburgring|top speed|km/h|mph',['#topspeed']),
  (r'le mans|rally|wrc|f1\b|race|racing|dakar',['#motorsport','#racing']),
  (r'auction|sold for',['#carauction','#classiccars']),
  (r'hybrid',['#hybrid']),
@@ -62,7 +62,7 @@ TOPIC = [  # (regex on text, tags)
  (r'launch|reveal|debut|premiere|new\b',['#newcar','#carlaunch']),
 ]
 MODELS = {'nsx':'#nsx','delta':'#lanciadelta','urus':'#urus','sf90':'#sf90','f8':'#ferrarif8','rs6':'#rs6','r8':'#audir8','e30':'#e30','ae86':'#ae86','rx-7':'#rx7','gt-r':'#gtr','skyline':'#skyline','evo':'#lancerevolution','wrx':'#wrx','ioniq':'#ioniq5n','elantra':'#elantran','a8':'#audia8','eqs':'#eqs','valkyrie':'#valkyrie','p1':'#mclarenp1','senna':'#mclarensenna','model s':'#models','cybertruck':'#cybertruck','boxster':'#boxster','cayman':'#cayman','taycan':'#taycan','911':'#porsche911','gt3':'#gt3rs','supra':'#supra','gt-r':'#gtr','gtr':'#gtr','mustang':'#mustang','corvette':'#corvette','civic':'#civictyper','integra':'#integra','golf':'#golfgti','gti':'#gti','m3':'#bmwm3','m4':'#bmwm4','m5':'#bmwm5','chiron':'#chiron','tourbillon':'#tourbillon','nevera':'#nevera','laferrari':'#laferrari','f40':'#f40','f50':'#f50','296':'#ferrari296','aventador':'#aventador','revuelto':'#revuelto','huracan':'#huracan','urus':'#urus','g-class':'#gwagon','defender':'#defender','model 3':'#model3','model y':'#modely','gt40':'#gt40','959':'#porsche959','917':'#porsche917','eqs':'#eqs','seal':'#bydseal','cr-v':'#crv','forester':'#forester','delta':'#lanciadelta'}
-BROAD = ['#carsofinstagram','#carnews','#cars','#carculture','#supercars','#carlifestyle','#dreamcar']
+BROAD = ['#carsofinstagram','#carnews','#cars','#carculture','#dreamcar']
 def make_tags15(text, maxn=15):
     t = text.lower(); out = []
     def add(xs):
@@ -96,7 +96,7 @@ def make_tags(text, maxn=5):
     if re.search(r'\b(ev|electric|battery|charging|kwh)\b',t): add('#electriccar')
     elif re.search(r'\b19[5-9]\d\b',t) and not re.search(r'202[4-9]',t): add('#classiccars')
     elif re.search(r'jdm|japan|toyota|nissan|honda|mazda|subaru|mitsubishi',t): add('#jdm')
-    elif re.search(r'hypercar|bugatti|koenigsegg|pagani|rimac|record|km/h|mph',t): add('#supercars')
+    elif re.search(r'hypercar|bugatti|koenigsegg|pagani|rimac|record|km/h|mph',t): add('#hypercar')
     else: add('#carnews')
     add('#carsofinstagram')
     out.append('#drivlume')
